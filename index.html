@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canam Consultants | Study Abroad & Visa Experts in Chandigarh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: { 500: '#1e40af', 600: '#1e3a8a', 700: '#172554' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .accordion-content { display: none; }
+        .accordion-open .accordion-content { display: block; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Bar -->
+    <div class="bg-blue-900 text-white py-2 px-4 text-sm flex justify-between items-center">
+        <div class="flex items-center gap-2 font-medium">
+            <span class="bg-yellow-400 text-blue-900 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">Top Rated</span>
+            <span>4.9★ Google Rating (120+ Verified Reviews)</span>
+        </div>
+        <div class="hidden md:block">Sector 17-C, Chandigarh | Call: +91 172 505 0666</div>
+    </div>
+
+    <!-- Header -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-heading font-bold text-blue-900 tracking-tight">CANAM<span class="text-blue-500">CONSULTANTS</span></div>
+            <div class="hidden md:flex gap-8 font-medium text-gray-700">
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#why-us" class="hover:text-blue-600 transition">Why Us</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <a href="#booking" class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">Book Consultation</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-white pt-20 pb-32">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-5xl md:text-6xl font-heading font-extrabold text-gray-900 leading-[1.1] mb-6">Your Global Education Journey Starts in Chandigarh.</h1>
+                <p class="text-xl text-gray-600 mb-8">Expert guidance for study abroad aspirants. From university selection to visa approval, we handle it all with precision.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-blue-700">Schedule Strategy Session</a>
+                    <a href="https://wa.me/911725050666?text=Hello%20Canam%20Consultants,%20I%20want%20to%20inquire%20about%20your%20services." class="border-2 border-gray-200 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50">WhatsApp Us</a>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-3xl border border-blue-100">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600">5000+</div>
+                        <div class="text-sm text-gray-500">Successful Visas</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600">4.9★</div>
+                        <div class="text-sm text-gray-500">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-heading font-bold text-center mb-16">Premium Service Portfolio</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                {[
+                    { title: "Signature Consultation", desc: "Tailored roadmap for top-tier universities." },
+                    { title: "Turnaround Package", desc: "High-success rate visa application filing." },
+                    { title: "Enterprise Care", desc: "Comprehensive document processing." },
+                    { title: "VIP 24/7 Support", desc: "Round-the-clock expert assistance." }
+                ].map((s) => (
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl transition group">
+                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition">★</div>
+                        <h3 class="text-xl font-bold mb-3">{s.title}</h3>
+                        <p class="text-gray-600">{s.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div id="formFeedback" class="hidden mb-6 p-4 bg-green-50 text-green-700 rounded-lg text-center font-bold">
+                Thank you! Our consultant will call you within 24 hours.
+            </div>
+            <form id="consultationForm" class="bg-gray-900 p-10 rounded-3xl text-white">
+                <h2 class="text-3xl font-bold mb-8">Request a Free Discovery Call</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Full Name" required class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700">
+                    <input type="email" placeholder="Email Address" required class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700">
+                    <input type="tel" placeholder="Phone Number" required class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700">
+                    <select class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700">
+                        <option>Study Abroad Destination</option>
+                        <option>Canada</option>
+                        <option>Australia</option>
+                        <option>UK / USA</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full mt-8 bg-blue-600 py-4 rounded-xl font-bold text-lg hover:bg-blue-500 transition">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="accordion border rounded-xl p-6 cursor-pointer" onclick="this.classList.toggle('accordion-open')">
+                    <div class="font-bold flex justify-between">How long does the visa process take? <span>+</span></div>
+                    <div class="accordion-content pt-4 text-gray-600">Processing times vary by country. Our team ensures all documentation is perfect to avoid unnecessary delays.</div>
+                </div>
+                <div class="accordion border rounded-xl p-6 cursor-pointer" onclick="this.classList.toggle('accordion-open')">
+                    <div class="font-bold flex justify-between">Are you officially licensed? <span>+</span></div>
+                    <div class="accordion-content pt-4 text-gray-600">Yes, Canam Consultants is a fully verified, legally compliant consultancy operating out of Sector 17-C, Chandigarh.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-gray-400 py-12 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-8 font-bold text-white text-xl">CANAM CONSULTANTS</div>
+            <p>Sector 17-C, Chandigarh | contact@canamconsultants.com | +91 172 505 0666</p>
+            <p class="mt-4 text-sm">&copy; 2023 Canam Consultants. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('consultationForm').onsubmit = function(e) {
+            e.preventDefault();
+            this.reset();
+            document.getElementById('formFeedback').classList.remove('hidden');
+            window.scrollTo({ top: document.getElementById('booking').offsetTop, behavior: 'smooth' });
+        };
+    </script>
+</body>
+</html>
